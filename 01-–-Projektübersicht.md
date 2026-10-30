@@ -32,22 +32,28 @@ Das Dashboard dient als zentrale Übersichtsseite.
 - Möglichkeit, eine neue Messung zu erstellen.
 
 ## Messungen
-<html><body>
-<!--StartFragment--><p><span>Die </span><span>Anwendung </span><span>muss </span><span>die </span><span>Erfassung </span><span>und </span><span>Verwaltung </span><span>von </span><span>Körpermessungen </span><span>ermöglichen.</span></p><p><span>Folgende </span><span>Werte </span><span>müssen </span><span>erfasst </span><span>werden </span><span>können:</span></p><div><div>
-Messwert | Einheit
--- | --
-Gewicht | kg
-Körperfettanteil | %
-BMI | automatisch berechnet
-Bauch | cm
-Brust | cm
-Bizeps | cm
-Hüfte | cm
-Oberschenkel | cm
+Die Anwendung muss die Erfassung und Verwaltung von Körpermessungen ermöglichen.
 
-</div></div><p><span>Zusätzliche </span><span>Anforderungen:</span></p><ul><li><div><div><p><span>Messungen </span><span>müssen </span><span>ein </span><span>Datum </span><span>besitzen.</span></p></div></div></li><li><div><div><p><span>Messungen </span><span>müssen </span><span>gespeichert </span><span>werden.</span></p></div></div></li><li><div><div><p><span>Bestehende </span><span>Messungen </span><span>müssen </span><span>bearbeitet </span><span>werden </span><span>können.</span></p></div></div></li><li><div><div><p><span>Messungen </span><span>müssen </span><span>gelöscht </span><span>werden </span><span>können.</span></p></div></div></li><li><div><div><p><span>Der </span><span>BMI </span><span>wird </span><span>automatisch </span><span>anhand </span><span>der </span><span>Körpergröße </span><span>berechnet.</span></p></div></div></li><li><div><div><p><span>Zusätzliche </span><span>Messungen </span><span>außerhalb </span><span>des </span><span>wöchentlichen </span><span>Rhythmus </span><span>sind </span><span>erlaubt.</span></p></div></div></li></ul><!--EndFragment-->
-</body>
-</html>
+Folgende Werte müssen erfasst werden können:
+Messwert	Einheit
+Gewicht	
+***
+kg
+Körperfettanteil	%
+BMI	automatisch berechnet
+Bauch	cm
+Brust	cm
+Bizeps	cm
+Hüfte	cm
+Oberschenkel	cm
+
+Zusätzliche Anforderungen:
+- Messungen müssen ein Datum besitzen.
+- Messungen müssen gespeichert werden.
+- Bestehende Messungen müssen bearbeitet werden können.
+- Messungen müssen gelöscht werden können.
+- Der BMI wird automatisch anhand der Körpergröße berechnet.
+- Zusätzliche Messungen außerhalb des wöchentlichen Rhythmus sind erlaubt.
 
 ## Fortschritt und Statistiken
 
