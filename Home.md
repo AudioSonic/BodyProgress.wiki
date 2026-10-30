@@ -1,1 +1,1 @@
-Welcome to the BodyProgress wiki!
+Projektübersicht, Ziele und Navigation
