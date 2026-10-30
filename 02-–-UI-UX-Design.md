@@ -1,5 +1,3 @@
-# 02 – UI/UX Design
-
 ## 1. Design Philosophy
 
 Body Progress verfolgt einen minimalistischen, modernen und datenorientierten Designansatz.
