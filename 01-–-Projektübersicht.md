@@ -133,16 +133,16 @@ Weitere Anforderungen:
 # 04 Nicht funktionale Anforderungen
 Diese Anforderungen beschreiben Qualitätsmerkmale der Anwendung.
 
-**Responsive Design**: Optimiert für Smartphones, Tablets und Desktop
-**PWA**: Installierbarkeit auf unterstützten Geräten
-**Offline**: Grundlegendes Caching statischer Inhalte
-**Datenpersistenz**: Daten bleiben dauerhaft gespeichert
-**Synchronisierung**: Daten sind auf verschiedenen Geräten verfügbar
-**Sicherheit**: Geschützte Kommunikation über HTTPS
-**Datenschutz**: Persönliche Daten und Fotos sind geschützt
-**Benutzerfreundlichkeit**: Einfache und intuitive Bedienung
-**Wartbarkeit**: Verständlicher und übersichtlicher Quellcode
-**Zuverlässigkeit**: Regelmäßige Backups und nachvollziehbare Fehlerbehandlung
+**Responsive Design**: Optimiert für Smartphones, Tablets und Desktop  
+**PWA**: Installierbarkeit auf unterstützten Geräten  
+**Offline**: Grundlegendes Caching statischer Inhalte  
+**Datenpersistenz**: Daten bleiben dauerhaft gespeichert  
+**Synchronisierung**: Daten sind auf verschiedenen Geräten verfügbar  
+**Sicherheit**: Geschützte Kommunikation über HTTPS  
+**Datenschutz**: Persönliche Daten und Fotos sind geschützt  
+**Benutzerfreundlichkeit**: Einfache und intuitive Bedienung  
+**Wartbarkeit**: Verständlicher und übersichtlicher Quellcode  
+**Zuverlässigkeit**: Regelmäßige Backups und nachvollziehbare Fehlerbehandlung  
 
 # 05 Projekteinschränkungen
 Folgende Einschränkungen gelten für die erste Version:
