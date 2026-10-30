@@ -35,17 +35,14 @@ Das Dashboard dient als zentrale Übersichtsseite.
 Die Anwendung muss die Erfassung und Verwaltung von Körpermessungen ermöglichen.
 
 Folgende Werte müssen erfasst werden können:
-Messwert	Einheit
-Gewicht	
-***
-kg
-Körperfettanteil	%
-BMI	automatisch berechnet
-Bauch	cm
-Brust	cm
-Bizeps	cm
-Hüfte	cm
-Oberschenkel	cm
+Gewicht: kg
+Körperfettanteil: %
+BMI: automatisch berechnet
+Bauch: cm
+Brust: cm
+Bizeps: cm
+Hüfte: cm
+Oberschenkel: cm
 
 Zusätzliche Anforderungen:
 - Messungen müssen ein Datum besitzen.
@@ -56,13 +53,79 @@ Zusätzliche Anforderungen:
 - Zusätzliche Messungen außerhalb des wöchentlichen Rhythmus sind erlaubt.
 
 ## Fortschritt und Statistiken
+Die Anwendung muss die Entwicklung der Körperwerte grafisch darstellen.
+
+Folgende Diagramme sind erforderlich:
+1. Gewichtsverlauf
+2. KFA-Verlauf
+3. BMI-Verlauf
+4. Bauchumfang
+5. Brustumfang
+6. Bizepsumfang
+7. Hüftumfang
+8. Oberschenkelumfang
+
+Weitere Anforderungen:
+- Diagramme müssen zeitlich sortiert sein.
+- Messpunkte müssen nachvollziehbar sein.
+- Unterschiedliche Zeiträume sollen auswählbar sein.
+- Die zugrunde liegenden Messwerte sollen einsehbar sein.
 
 ## Meilensteine
+Die Anwendung muss eine Übersicht vordefinierter Gewichtsmilestones bereitstellen.
+- Milestones werden vorab definiert.
+- Jeder Milestone besitzt ein Zielgewicht.
+- Jeder Milestone besitzt eine Beschreibung.
+- Eine ungefähre zeitliche Einordnung kann hinterlegt werden.
+- Ein Milestone wird automatisch als erreicht markiert, sobald das Zielgewicht bei drei Messungen erreicht oder unterschritten wurde.
+- Bereits erreichte Milestones bleiben dauerhaft als erreicht gekennzeichnet.
+Das eigentliche KFA-Endziel ist unabhängig von den Gewichtsmilestones.
 
 ## Fortschrittsfotos
+Die Anwendung muss die Speicherung persönlicher Fortschrittsfotos ermöglichen.
+
+Pro Messung können vier Fotos hinzugefügt werden:
+- Gesicht Frontal
+- Gesicht Seitlich
+- Ganzkörper Frontal
+- Ganzkörper Seitlich
+
+Weitere Anforderungen:
+- Fotos sind einer Messung zugeordnet.
+- Fotos werden nach Datum sortiert.
+- Fotos können einzeln betrachtet werden.
+- Fotos verschiedener Messzeitpunkte können miteinander verglichen werden.
+- Das Hochladen von Fotos ist optional.
 
 ## Tägliche Ziele
+Die Anwendung muss drei tägliche Ziele bereitstellen:
+Kraftsport: Krafttraining durchgeführt
+Ernährung: Ernährungsvorgaben eingehalten
+Cardio: Cardioeinheit durchgeführt
+
+Weitere Anforderungen:
+- Ziele können einzeln abgehakt werden.
+- Der Status kann jederzeit korrigiert werden.
+- Änderungen werden dauerhaft gespeichert.
+- Jeder Tag besitzt einen eigenen Datensatz.
 
 ## Jahresübersicht
+Die Anwendung muss eine Jahresübersicht mit 365 Tagesfeldern bereitstellen.
+Grün: Alle drei Ziele erreicht
+Gelb: Ein oder zwei Ziele erreicht
+Rot: Kein Ziel erreicht
+Grau: Tag liegt in der Zukunft
 
-Projektbeschreibung, Vision, Scope und Anforderungen
+Weitere Anforderungen:
+- Jeder Tag entspricht genau einem Kästchen.
+- Bereits vergangene Tage werden anhand der gespeicherten Tagesziele dargestellt.
+- Die Übersicht beginnt am 01.11.2026.
+- Die Übersicht endet am 31.10.2027.
+- Ein Klick auf einen Tag zeigt dessen Tagesziele.
+
+## Authentication & User Management
+- Die Anwendung besitzt einen persönlichen Login.
+- Nur der autorisierte Benutzer darf auf seine Daten zugreifen.
+- Eine Registrierung durch weitere Benutzer ist nicht erforderlich.
+- Die Anwendung benötigt keine Rollen- oder Rechteverwaltung.
+- Projektbeschreibung, Vision, Scope und Anforderungen
