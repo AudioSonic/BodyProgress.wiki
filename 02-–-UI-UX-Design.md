@@ -399,5 +399,3 @@ Das UI/UX-Konzept gilt als abgeschlossen, wenn:
 - Die Fotoaufnahme inklusive Alignment Guide spezifiziert ist.
 - Die UX-Richtlinien festgelegt sind.
 - Der Funktionsumfang für Version 1.0 abgegrenzt ist.
-
-**Status: UI/UX Design – Konzept abgestimmt.**
