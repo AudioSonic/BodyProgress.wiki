@@ -145,7 +145,7 @@ Jedes Ziel kann unabhängig abgehakt und wieder deaktiviert werden.
 Die Bedienung soll mit möglichst wenigen Interaktionen möglich sein.
 
 ### 4.2 Progress & Statistics
-<img width="1536" height="1024" alt="grafik" src="https://github.com/user-attachments/assets/de3ead65-170f-40b3-8047-bd0c2af9c027" />  
+<img width="800" height="512" alt="grafik" src="https://github.com/user-attachments/assets/de3ead65-170f-40b3-8047-bd0c2af9c027" />  
 
 Die Verlaufsansicht visualisiert die Entwicklung aller erfassten Körperwerte.
 
@@ -179,7 +179,7 @@ Mögliche Zeiträume:
 Die Diagramme sollen übersichtlich bleiben und keine unnötigen Informationen darstellen.
 
 ### 4.3 Milestones
-<img width="1536" height="1024" alt="grafik" src="https://github.com/user-attachments/assets/2c2bf242-5395-4e2f-8616-ba988dc81981" />  
+<img width="800" height="512" alt="grafik" src="https://github.com/user-attachments/assets/2c2bf242-5395-4e2f-8616-ba988dc81981" />  
 
 
 Die Milestone-Ansicht stellt die vordefinierten Gewichtsetappen dar.
@@ -205,7 +205,7 @@ Zukünftige Milestones bleiben neutral dargestellt.
 Die automatische Erkennung basiert auf drei beliebigen Messungen, bei denen das entsprechende Zielgewicht erreicht oder unterschritten wurde.
 
 ### 4.4 Progress Photos
-<img width="1536" height="1024" alt="grafik" src="https://github.com/user-attachments/assets/6e9633de-7f47-4726-bafa-9550599e575d" />  
+<img width="800" height="512" alt="grafik" src="https://github.com/user-attachments/assets/6e9633de-7f47-4726-bafa-9550599e575d" />  
 
 Die Fotoansicht dokumentiert körperliche Veränderungen über den gesamten Challenge-Zeitraum.
 
@@ -248,7 +248,7 @@ Funktionalitäten:
 Die Umsetzung erfolgt ohne KI oder automatische Bilderkennung.
 
 ### 4.5 New Measurement
-<img width="1536" height="1024" alt="grafik" src="https://github.com/user-attachments/assets/a36f7b71-8e8b-452e-be1d-136febed0aa1" />  
+<img width="800" height="512" alt="grafik" src="https://github.com/user-attachments/assets/a36f7b71-8e8b-452e-be1d-136febed0aa1" />  
 
 Das Messformular wird über den Button "Neue Messung" im Dashboard geöffnet.
 
@@ -286,7 +286,7 @@ Fotos sind optional.
 - Fehler werden verständlich angezeigt.
 
 ### 4.6 Year Overview
-<img width="1536" height="1024" alt="grafik" src="https://github.com/user-attachments/assets/d4c57620-8eef-4506-a4ab-7b5815aa12f5" />  
+<img width="800" height="512" alt="grafik" src="https://github.com/user-attachments/assets/d4c57620-8eef-4506-a4ab-7b5815aa12f5" />  
 
 Die Jahresübersicht stellt die täglichen Ziele über den gesamten Challenge-Zeitraum dar.
 
