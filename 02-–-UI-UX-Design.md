@@ -92,7 +92,7 @@ Die Funktion "Neue Messung" erhält keinen eigenen Navigationseintrag. Sie wird 
 ## 4. Main Views
 
 ### 4.1 Dashboard
-<img width="800" height="512" alt="grafik" src="https://github.com/user-attachments/assets/f6fc5d17-a14e-497d-8490-b68a13c24063" />  
+<img width="600" height="600" alt="grafik" src="https://github.com/user-attachments/assets/f6fc5d17-a14e-497d-8490-b68a13c24063" />  
 
 Das Dashboard ist die zentrale Startseite der Anwendung.
 
