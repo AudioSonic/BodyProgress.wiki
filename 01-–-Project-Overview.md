@@ -1,1 +1,0 @@
-Projektbeschreibung, Vision, Scope und Anforderungen
