@@ -129,3 +129,39 @@ Weitere Anforderungen:
 - Eine Registrierung durch weitere Benutzer ist nicht erforderlich.
 - Die Anwendung benötigt keine Rollen- oder Rechteverwaltung.
 - Projektbeschreibung, Vision, Scope und Anforderungen
+
+# 04 Nicht funktionale Anforderungen
+Diese Anforderungen beschreiben Qualitätsmerkmale der Anwendung.
+
+**Responsive Design**: Optimiert für Smartphones, Tablets und Desktop
+**PWA**: Installierbarkeit auf unterstützten Geräten
+**Offline**: Grundlegendes Caching statischer Inhalte
+**Datenpersistenz**: Daten bleiben dauerhaft gespeichert
+**Synchronisierung**: Daten sind auf verschiedenen Geräten verfügbar
+**Sicherheit**: Geschützte Kommunikation über HTTPS
+**Datenschutz**: Persönliche Daten und Fotos sind geschützt
+**Benutzerfreundlichkeit**: Einfache und intuitive Bedienung
+**Wartbarkeit**: Verständlicher und übersichtlicher Quellcode
+**Zuverlässigkeit**: Regelmäßige Backups und nachvollziehbare Fehlerbehandlung
+
+# 05 Projekteinschränkungen
+Folgende Einschränkungen gelten für die erste Version:
+- Single-User-Anwendung.
+- Ein festes Challenge-Ziel.
+- Ein festgelegter Challenge-Zeitraum.
+- Keine komplexen Prognoseberechnungen.
+- Keine automatische Erfassung von Körperdaten.
+- Keine vollständige Offline-Datensynchronisierung.
+- Keine Integration externer Fitnessgeräte.
+- Keine Ernährungsplanung.
+
+# 06 Out of Scope
+Folgende Funktionen sind ausdrücklich nicht Bestandteil von Version 1.0:
+- Kalorienzähler und Ernährungstagebuch.
+- Rezeptverwaltung.
+- Trainingsplanverwaltung.
+- KI-gestützte Empfehlungen.
+- Smartwatch-Integration.
+- Community und soziale Funktionen.
+- Mehrere Benutzerkonten.
+- Automatische Körperanalyse anhand von Fotos.
