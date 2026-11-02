@@ -1,5 +1,3 @@
-# 04 – Data Model
-
 ## 1. Overview
 
 Das Data Model beschreibt die Struktur der Daten, die Body Progress dauerhaft speichern und verarbeiten muss.
