@@ -1,5 +1,3 @@
-# 03 – Architecture
-
 ## 1. Architecture Overview
 
 Body Progress verwendet eine klassische Client-Server-Architektur.
