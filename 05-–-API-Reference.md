@@ -1,5 +1,3 @@
-# 05 – API Reference
-
 ## 1. Overview
 
 Die REST API bildet die zentrale Kommunikationsschnittstelle zwischen dem React-Frontend und dem ASP.NET Core Backend.
