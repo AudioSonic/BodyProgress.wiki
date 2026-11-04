@@ -1,5 +1,3 @@
-# 01 – Project Requirements
-
 ## 1. Projektbeschreibung
 
 Body Progress ist eine persönliche, mobile-first Progressive Web App zur Dokumentation und Analyse der körperlichen Entwicklung während einer einjährigen Abnehm-Challenge.
