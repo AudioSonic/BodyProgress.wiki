@@ -1,1 +1,0 @@
-Projektübersicht, Ziele und Navigation
