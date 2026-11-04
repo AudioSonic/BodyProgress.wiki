@@ -1,375 +1,185 @@
-## 1. Ziel
+# 08 – Development Process
+
+## 1. Ziel und Grundprinzipien
 
 Diese Seite definiert die verbindlichen Arbeitsweisen und Qualitätsstandards für die Entwicklung von Body Progress.
 
-Sie legt fest, wie Änderungen versioniert, Funktionen entwickelt, Tests durchgeführt, Code strukturiert und Entwicklungsaufgaben organisiert werden.
+Ziel ist eine nachvollziehbare, wartbare Entwicklung, bei der gleichzeitig professionelle Entwicklungspraktiken erlernt und angewendet werden.
 
-Das Ziel ist eine nachvollziehbare und wartbare Entwicklung, bei der nicht nur eine funktionierende Anwendung entsteht, sondern auch professionelle Entwicklungspraktiken erlernt und angewendet werden.
+**Grundprinzipien:**
+- **Eigenständigkeit:** Probleme zunächst selbstständig analysieren und Lösungsansätze entwickeln.
+- **Nachvollziehbarkeit:** Änderungen über Commits, Issues und Dokumentation festhalten.
+- **Kleine Schritte:** Aufgaben überschaubar gestalten.
+- **Qualität:** Lesbarer, getesteter und wartbarer Code hat Vorrang.
+- **Kontinuierliches Lernen:** Erkenntnisse und wichtige Entscheidungen dokumentieren.
+- **Einfachheit:** Nur Werkzeuge und Prozesse einsetzen, die einen tatsächlichen Mehrwert bieten.
 
-### Grundprinzipien
-
-- **Eigenständigkeit:** Technische Probleme und Lösungsansätze werden zunächst selbstständig analysiert.
-- **Nachvollziehbarkeit:** Änderungen sollen anhand von Commits, Issues und Dokumentation nachvollziehbar sein.
-- **Kleine Schritte:** Funktionen werden in überschaubaren Einheiten entwickelt.
-- **Qualität:** Lesbarer, getesteter und wartbarer Code hat Vorrang vor schneller Implementierung.
-- **Kontinuierliches Lernen:** Neue Erkenntnisse und technische Entscheidungen werden dokumentiert.
-- **Einfachheit:** Es werden nur Werkzeuge und Prozesse eingeführt, die einen tatsächlichen Mehrwert bieten.
-
----
-
-# 2. Git Workflow
-
-## 2.1 Grundstruktur
-
-Git wird zur Versionsverwaltung eingesetzt. GitHub dient als zentrale Plattform für Repository, Issues, Milestones und Projektdokumentation.
+## 2. Git Workflow
 
 Es wird ein vereinfachter Feature-Branch-Workflow verwendet.
 
 | Branch | Zweck |
 |---|---|
-| `main` | Stabiler, funktionsfähiger Entwicklungsstand |
+| `main` | Stabiler Entwicklungsstand |
 | `feature/*` | Neue Funktionen |
 | `fix/*` | Fehlerbehebungen |
-| `refactor/*` | Technische Verbesserungen ohne neue Funktionalität |
+| `refactor/*` | Technische Verbesserungen |
 | `docs/*` | Dokumentationsänderungen |
 
-Direkte Änderungen an `main` sollen vermieden werden. Neue Arbeiten werden grundsätzlich in separaten Branches durchgeführt.
+Neue Arbeiten werden grundsätzlich in separaten Branches durchgeführt. Direkte Änderungen an `main` sollen vermieden werden.
 
-## 2.2 Branch-Namenskonvention
+**Branch-Namen:** Kurz, eindeutig und englisch, z. B. `feature/dashboard` oder `fix/bmi-calculation`.
 
-Branch-Namen werden kurz, eindeutig und in englischer Sprache formuliert.
-
-Beispiele:
-
-- `feature/measurement-management`
-- `feature/dashboard`
-- `fix/bmi-calculation`
-- `refactor/api-client`
-- `docs/update-architecture`
-
-Jeder Branch sollte möglichst genau eine zusammenhängende Aufgabe behandeln.
-
-## 2.3 Commit-Konvention
-
-Commits sollen eine kurze und eindeutige Beschreibung der Änderung enthalten.
-
-Es wird das Format **Conventional Commits** verwendet:
-
-`type(scope): description`
+**Commits:** Es gilt Conventional Commits im Format `type(scope): description`.
 
 | Typ | Verwendung |
 |---|---|
 | `feat` | Neue Funktion |
 | `fix` | Fehlerbehebung |
-| `refactor` | Code-Verbesserung ohne Funktionsänderung |
-| `test` | Tests hinzufügen oder verändern |
+| `refactor` | Code-Verbesserung |
+| `test` | Tests |
 | `docs` | Dokumentation |
-| `style` | Formatierung und Code-Stil ohne Logikänderung |
+| `style` | Formatierung |
 | `chore` | Wartung und Konfiguration |
 | `build` | Build-System und Abhängigkeiten |
-| `ci` | CI/CD-Konfiguration |
+| `ci` | CI/CD |
 
-Beispiele:
+**Pull Requests:** Auch im Einzelentwicklerprojekt werden Pull Requests verwendet. Nach Implementierung und Tests erfolgt eine eigene Code Review. Anschließend wird der Pull Request in `main` integriert und der Branch gelöscht.
 
-- `feat(measurements): add measurement creation`
-- `fix(dashboard): correct progress calculation`
-- `test(bmi): add calculation tests`
-- `docs(api): update endpoint documentation`
-
-Commits sollen klein genug sein, um einzelne Änderungen nachvollziehen zu können.
-
-## 2.4 Pull Requests
-
-Auch bei einem Einzelentwicklerprojekt werden Pull Requests verwendet.
-
-Ablauf:
-
-1. Feature-Branch erstellen.
-2. Änderungen implementieren.
-3. Tests ausführen.
-4. Code selbst überprüfen.
-5. Pull Request erstellen.
-6. Änderungen und Testergebnisse überprüfen.
-7. Pull Request nach erfolgreicher Prüfung in `main` integrieren.
-8. Branch löschen.
-
-Ein Pull Request benötigt keine zweite Person als Reviewer. Die eigene Code Review dient dazu, Änderungen bewusst zu prüfen, bevor sie in den stabilen Entwicklungsstand übernommen werden.
-
-## 2.5 Regeln für main
-
-- `main` soll jederzeit einen funktionsfähigen Stand enthalten.
+**Regeln für `main`:**
+- Jederzeit möglichst funktionsfähig halten.
 - Keine ungetesteten Änderungen integrieren.
-- Keine Zugangsdaten oder Secrets committen.
-- Keine persönlichen Messdaten oder privaten Fortschrittsfotos committen.
-- Fehlerhafte Änderungen nach Möglichkeit durch einen neuen Commit korrigieren, nicht durch unüberlegte Änderungen an der Git-Historie.
+- Keine Zugangsdaten, Secrets, persönlichen Messdaten oder privaten Fotos committen.
 
----
+## 3. Testing
 
-# 3. Testing
+Tests sind Bestandteil der Entwicklung und werden kontinuierlich durchgeführt, nicht erst vor dem Release.
 
-## 3.1 Grundsatz
+**Testarten:**
 
-Tests sind Bestandteil der Entwicklung und werden nicht ausschließlich am Ende eines Milestones durchgeführt.
+| Testart | Zweck und Beispiele |
+|---|---|
+| Unit Tests | Einzelne Funktionen und Geschäftslogik, z. B. BMI- und Fortschrittsberechnung |
+| Integrationstests | Zusammenspiel von API, Datenbank, Authentifizierung und Dateispeicherung |
+| Frontend Tests | Komponenten, Formulare, Navigation und UI-Zustände |
+| End-to-End Tests | Vollständige Benutzerabläufe wie Login, Messung erstellen oder Foto hochladen |
 
-Jede wichtige Funktion soll entsprechend ihrer Komplexität und Kritikalität getestet werden.
+Der Schwerpunkt liegt auf kritischer Geschäftslogik, Datenverarbeitung, API-Endpunkten, Sicherheit und zentralen Benutzerabläufen. Manuelle Tests ergänzen die automatisierten Tests, insbesondere bei Layout, Responsiveness und Bedienbarkeit.
 
-Es wird zwischen automatisierten Tests und manuellen Tests unterschieden.
-
-## 3.2 Testarten
-
-### Unit Tests
-
-Unit Tests überprüfen einzelne Funktionen oder Komponenten isoliert.
-
-Beispiele:
-
-- BMI-Berechnung
-- Berechnung des KFA-Fortschritts
-- Erkennung erreichter Meilensteine
-- Validierung von Messwerten
-- Berechnung des Status täglicher Ziele
-
-Ziel ist es, die korrekte Funktionsweise wichtiger Logik unabhängig von der restlichen Anwendung sicherzustellen.
-
-### Integrationstests
-
-Integrationstests überprüfen das Zusammenspiel mehrerer Komponenten.
-
-Beispiele:
-
-- API-Endpunkt mit Datenbank
-- Erstellen und Abrufen einer Messung
-- Authentifizierung und Zugriffsschutz
-- Foto-Upload und Speicherung
-- Aktualisierung eines Tagesziels
-
-### Frontend Tests
-
-Frontend Tests überprüfen das Verhalten einzelner Komponenten und Benutzeroberflächen.
-
-Beispiele:
-
-- Formularvalidierung
-- Anzeige von Messwerten
-- Navigation
-- Lade- und Fehlerzustände
-- Interaktionen mit Diagrammen
-
-### End-to-End Tests
-
-End-to-End Tests überprüfen vollständige Benutzerabläufe aus Sicht eines Anwenders.
-
-Beispiele:
-
-- Login durchführen
-- Neue Messung erstellen
-- Messung bearbeiten
-- Dashboard aufrufen
-- Tagesziele dokumentieren
-- Fortschrittsfoto hochladen
-
-## 3.3 Teststrategie
-
-Nicht jede einzelne UI-Komponente benötigt umfangreiche automatisierte Tests.
-
-Der Schwerpunkt liegt auf:
-
-1. Kritischer Geschäftslogik
-2. Datenverarbeitung und Berechnungen
-3. API-Endpunkten
-4. Authentifizierung und Sicherheit
-5. Zentralen Benutzerabläufen
-
-Manuelle Tests ergänzen die automatisierten Tests, insbesondere bei Layout, Responsiveness und Bedienbarkeit.
-
-## 3.4 Testregeln
-
-- Neue wichtige Geschäftslogik erhält passende Unit Tests.
-- Fehlerbehebungen sollen nach Möglichkeit durch einen Regressionstest abgesichert werden.
-- API-Endpunkte werden auf erfolgreiche und fehlerhafte Eingaben geprüft.
-- Tests müssen reproduzierbar sein.
-- Tests dürfen nicht von zufälligen oder persönlichen Produktivdaten abhängen.
-- Vor dem Zusammenführen eines Branches werden die relevanten Tests ausgeführt.
+**Testregeln:**
+- Neue wichtige Geschäftslogik erhält passende Tests.
+- Fehlerbehebungen sollen nach Möglichkeit durch Regressionstests abgesichert werden.
+- API-Endpunkte werden mit gültigen und ungültigen Eingaben geprüft.
+- Tests müssen reproduzierbar sein und dürfen nicht von Produktivdaten abhängen.
+- Relevante Tests werden vor jedem Pull Request ausgeführt.
 - Vor dem Release müssen alle vorgesehenen Tests erfolgreich sein.
 
-## 3.5 Vorgesehene Werkzeuge
+**Vorgesehene Werkzeuge:**
+- Backend: xUnit und WebApplicationFactory
+- Frontend: Vitest und React Testing Library
+- End-to-End: Playwright
+- API-Tests: Swagger UI
 
-| Bereich | Werkzeug |
+Die Werkzeuge werden schrittweise eingeführt, sobald sie benötigt werden.
+
+## 4. Coding Guidelines
+
+### Allgemeine Regeln
+- Aussagekräftige Namen und klar abgegrenzte Funktionen verwenden.
+- Doppelte Logik und unnötige Komplexität vermeiden.
+- Komponenten und Funktionen überschaubar halten.
+- Kommentare erklären das Warum.
+- Ungenutzten Code und Abhängigkeiten entfernen.
+- Keine Secrets oder persönlichen Daten im Quellcode hinterlegen.
+
+### Namenskonventionen
+
+| Element | Konvention |
 |---|---|
-| Backend Unit Tests | xUnit |
-| Backend Integrationstests | ASP.NET Core Testserver / WebApplicationFactory |
-| Frontend Unit Tests | Vitest |
-| Frontend Component Tests | React Testing Library |
-| End-to-End Tests | Playwright |
-| API-Tests während der Entwicklung | Swagger UI |
+| React Components | PascalCase |
+| TypeScript Variablen und Funktionen | camelCase |
+| TypeScript Types und Interfaces | PascalCase |
+| C# Klassen, Methoden und Properties | PascalCase |
+| Private C# Felder | `_camelCase` |
 
-Die Werkzeuge werden schrittweise eingeführt, sobald sie im jeweiligen Milestone benötigt werden.
-
----
-
-# 4. Coding Guidelines
-
-## 4.1 Allgemeine Regeln
-
-Der Code soll verständlich, konsistent und wartbar sein.
-
-- Aussagekräftige Namen verwenden.
-- Funktionen und Komponenten möglichst auf eine klar definierte Aufgabe beschränken.
-- Doppelte Logik vermeiden.
-- Komplexe Funktionen in kleinere Einheiten aufteilen.
-- Keine unnötig komplizierten Architekturkonzepte einführen.
-- Kommentare erklären das Warum, nicht lediglich das Was.
-- Tote Codeabschnitte und ungenutzte Abhängigkeiten entfernen.
-- Keine Secrets, Passwörter oder persönlichen Daten im Quellcode hinterlegen.
-
-## 4.2 Namenskonventionen
-
-| Element | Konvention | Beispiel |
-|---|---|---|
-| React Components | PascalCase | `MeasurementForm` |
-| TypeScript Variablen | camelCase | `currentWeight` |
-| Funktionen | camelCase | `calculateBmi()` |
-| Interfaces / Types | PascalCase | `MeasurementDto` |
-| Konstanten | camelCase | `targetBodyFat` |
-| C# Klassen | PascalCase | `MeasurementService` |
-| C# Methoden | PascalCase | `GetMeasurements()` |
-| C# Properties | PascalCase | `BodyFat` |
-| Private C# Felder | `_camelCase` | `_dbContext` |
-
-## 4.3 Frontend Guidelines
-
-**React und TypeScript**
-
-- Funktionale React-Komponenten verwenden.
-- TypeScript konsequent einsetzen.
-- `any` möglichst vermeiden.
-- Props über klar definierte Typen beschreiben.
+### Frontend – React und TypeScript
+- Funktionale Komponenten und TypeScript verwenden.
+- `any` möglichst vermeiden und Props typisieren.
 - Wiederverwendbare Komponenten entwickeln.
-- Komponenten nicht unnötig groß werden lassen.
-- Geschäftslogik möglichst von der Darstellung trennen.
+- Geschäftslogik und Darstellung sinnvoll trennen.
 - API-Kommunikation zentral organisieren.
 - Lade-, Fehler- und Leerzustände berücksichtigen.
-- React Hooks entsprechend ihren Regeln verwenden.
+- React Hooks regelkonform einsetzen.
+- Die Projektstruktur primär nach Funktionsbereichen organisieren.
 
-**Projektstruktur**
-
-Die Struktur soll sich primär an den Funktionen der Anwendung orientieren.
-
-Beispielhafte Feature-Bereiche:
-
-- Dashboard
-- Measurements
-- Statistics
-- DailyGoals
-- Milestones
-- Photos
-- Profile
-
-Gemeinsam verwendete UI-Komponenten und technische Hilfsfunktionen werden zentral organisiert.
-
-## 4.4 Backend Guidelines
-
-**ASP.NET Core und C#**
-
-- Asynchrone Datenbankzugriffe verwenden.
-- DTOs für die Kommunikation mit dem Frontend einsetzen.
+### Backend – ASP.NET Core und C#
+- Datenbankzugriffe asynchron durchführen.
+- DTOs für die API-Kommunikation verwenden.
 - Eingaben serverseitig validieren.
-- HTTP-Statuscodes korrekt verwenden.
-- Fehler einheitlich über ProblemDetails zurückgeben.
-- Geschäftslogik nicht unnötig in Controller schreiben.
-- Dependency Injection für Abhängigkeiten verwenden.
-- Entity Framework Core für Datenbankzugriffe einsetzen.
-- Datenbankzugriffe möglichst effizient gestalten.
+- HTTP-Statuscodes und ProblemDetails korrekt einsetzen.
+- Geschäftslogik nicht unnötig in Controllern unterbringen.
+- Dependency Injection und Entity Framework Core verwenden.
+- Datenbankzugriffe effizient gestalten.
 - Sicherheitsprüfungen serverseitig durchführen.
 
-**Architektur**
-
-Die Backend-Struktur soll übersichtlich und nicht unnötig komplex sein.
-
-Controller, DTOs, Entities, DbContext und Services werden nach ihrer jeweiligen Verantwortung getrennt.
-
-Services werden dort eingesetzt, wo Geschäftslogik oder wiederverwendbare Abläufe dies sinnvoll machen.
+Controller, DTOs, Entities, DbContext und Services werden nach Verantwortung getrennt. Services kommen dort zum Einsatz, wo sie tatsächlich sinnvoll sind.
 
 Repository Pattern, CQRS und Microservices sind für Version 1.0 nicht vorgesehen.
 
-## 4.5 Formatierung und Codequalität
-
-- Einheitliche Formatierung verwenden.
-- Automatische Formatierung und Linting einsetzen, wo sinnvoll.
+### Codequalität
+- Einheitliche Formatierung und sinnvolles Linting einsetzen.
 - TypeScript Strict Mode aktivieren.
-- Compiler-Warnungen ernst nehmen.
-- Backend- und Frontend-Code regelmäßig auf unnötige Komplexität überprüfen.
+- Compiler-Warnungen beachten.
+- Komplexität regelmäßig überprüfen.
 - Abhängigkeiten bewusst auswählen und aktuell halten.
 
----
+## 5. Organisation und Aufgabenverwaltung
 
-# 5. Organisation und Aufgabenverwaltung
-
-## 5.1 GitHub Issues
+### GitHub Issues
 
 Jede konkrete Entwicklungsaufgabe wird als GitHub Issue dokumentiert.
 
-Ein Issue sollte folgende Informationen enthalten:
-
+Ein Issue enthält:
 - **Title:** Eindeutiger Aufgabentitel
 - **Description:** Was soll umgesetzt werden?
 - **Context:** Warum ist die Aufgabe notwendig?
-- **Acceptance Criteria:** Wann ist die Aufgabe erfüllt?
-- **Milestone:** Zu welchem Milestone gehört sie?
-- **Labels:** Welche Art von Aufgabe liegt vor?
+- **Acceptance Criteria:** Wann ist sie erfüllt?
+- **Milestone:** Zugehöriger Entwicklungsabschnitt
+- **Labels:** Art der Aufgabe
 
 Issues sollen klein und konkret genug sein, um eigenständig bearbeitet und abgeschlossen werden zu können.
 
-## 5.2 Labels
+### Labels
 
-Folgende Labels werden verwendet:
+Vorgesehene Labels:
 
-| Label | Bedeutung |
-|---|---|
-| `frontend` | Frontend-Aufgabe |
-| `backend` | Backend-Aufgabe |
-| `database` | Datenbank-Aufgabe |
-| `testing` | Testaufgabe |
-| `documentation` | Dokumentation |
-| `bug` | Fehler |
-| `enhancement` | Verbesserung oder Erweiterung |
-| `refactoring` | Technische Überarbeitung |
-| `research` | Recherche oder technische Klärung |
+`frontend`, `backend`, `database`, `testing`, `documentation`, `bug`, `enhancement`, `refactoring`, `research`.
 
-## 5.3 Milestones
+### Milestones
 
-Milestones bilden die größeren Entwicklungsabschnitte ab.
+Milestones bilden größere Entwicklungsabschnitte ab und enthalten mehrere zusammengehörige Issues.
 
-Jeder Milestone enthält mehrere zusammengehörige Issues.
-
-Ein Milestone gilt erst dann als abgeschlossen, wenn:
-
+Ein Milestone gilt als abgeschlossen, wenn:
 - Alle zugehörigen Issues abgeschlossen sind.
 - Die Definition of Done erfüllt ist.
 - Die Funktionalität überprüft wurde.
-- Notwendige Dokumentationen aktualisiert wurden.
+- Die notwendige Dokumentation aktualisiert wurde.
 
-## 5.4 Priorisierung
-
-Aufgaben werden nach ihrer Bedeutung für den Projektfortschritt priorisiert.
+### Priorisierung
 
 | Priorität | Bedeutung |
 |---|---|
-| `P1 – Critical` | Blockiert die Entwicklung oder betrifft kritische Sicherheit |
-| `P2 – High` | Wichtig für den aktuellen Milestone |
-| `P3 – Medium` | Sinnvolle Aufgabe, aber nicht unmittelbar erforderlich |
-| `P4 – Low` | Optionale Verbesserung |
+| P1 – Critical | Blockiert die Entwicklung oder betrifft kritische Sicherheit |
+| P2 – High | Wichtig für den aktuellen Milestone |
+| P3 – Medium | Sinnvoll, aber nicht unmittelbar erforderlich |
+| P4 – Low | Optionale Verbesserung |
 
-Die Priorisierung soll verhindern, dass optionale Verbesserungen wichtige Kernfunktionen verdrängen.
-
-## 5.5 Arbeitsablauf
-
-Für jede Aufgabe gilt folgender Ablauf:
+### Arbeitsablauf
 
 1. Issue lesen und Ziel verstehen.
 2. Voraussetzungen und offene Fragen klären.
-3. Benötigte technische Konzepte recherchieren.
-4. Lösungsansatz eigenständig erarbeiten.
+3. Technische Konzepte recherchieren.
+4. Eigenen Lösungsansatz erarbeiten.
 5. Feature-Branch erstellen.
 6. Implementierung durchführen.
 7. Tests ausführen.
@@ -377,82 +187,35 @@ Für jede Aufgabe gilt folgender Ablauf:
 9. Pull Request erstellen und integrieren.
 10. Issue schließen.
 
----
+## 6. Dokumentation und technische Entscheidungen
 
-# 6. Dokumentation und technische Entscheidungen
+Das GitHub Wiki ist die zentrale Dokumentationsplattform. Es enthält Anforderungen, Architektur, Datenmodell, API-Referenz, Roadmap, Entwicklungsprozess, Glossar und wichtige Erkenntnisse.
 
-## 6.1 Wiki
+**Decision Log:** Wichtige technische Entscheidungen werden mit Datum, Fragestellung, gewählter Lösung, Begründung, Alternativen und möglichen Konsequenzen dokumentiert.
 
-Das GitHub Wiki ist die zentrale Dokumentationsplattform des Projekts.
+**Knowledge Base:** Technische Erkenntnisse, Konzepte, Problemlösungen, hilfreiche Quellen und eigene Erfahrungen werden gesammelt.
 
-Dort werden folgende Informationen gepflegt:
+Die Dokumentation wird während der Entwicklung aktuell gehalten.
 
-- Anforderungen
-- Architektur
-- Datenmodell
-- API-Referenz
-- Roadmap
-- Entwicklungsprozess
-- Technische Grundlagen und Glossar
-- Wichtige Entscheidungen
-- Erkenntnisse und bekannte Einschränkungen
+## 7. Definition of Done
 
-Die Dokumentation soll während der Entwicklung aktuell gehalten werden.
+Eine Aufgabe gilt als abgeschlossen, wenn alle zutreffenden Kriterien erfüllt sind:
 
-## 6.2 Decision Log
-
-Wichtige technische Entscheidungen werden dokumentiert.
-
-Eine Entscheidung sollte enthalten:
-
-- Datum
-- Fragestellung
-- Gewählte Lösung
-- Begründung
-- Alternativen
-- Mögliche Konsequenzen
-
-Nicht jede kleine Implementierungsentscheidung muss dokumentiert werden. Relevant sind insbesondere Entscheidungen, die Architektur, Datenmodell, Sicherheit oder zukünftige Erweiterbarkeit beeinflussen.
-
-## 6.3 Knowledge Base
-
-Neue technische Erkenntnisse werden in der Knowledge Base gesammelt.
-
-Dazu gehören beispielsweise:
-
-- Erklärungen wichtiger Konzepte
-- Probleme und deren Lösungen
-- Nützliche Dokumentationsquellen
-- Technische Besonderheiten
-- Eigene Erkenntnisse aus der Implementierung
-
-Die Knowledge Base soll langfristig als persönliches Nachschlagewerk für die erlernten Technologien dienen.
-
----
-
-# 7. Definition of Done
-
-Eine Aufgabe gilt erst dann als abgeschlossen, wenn alle zutreffenden Kriterien erfüllt sind:
-
-- Die geforderte Funktionalität ist implementiert.
-- Der Code ist verständlich und entspricht den Coding Guidelines.
+- Funktionalität ist implementiert.
+- Code entspricht den Coding Guidelines.
 - Relevante Tests wurden durchgeführt.
 - Bestehende Funktionen wurden auf Regressionen überprüft.
-- Fehler und Ladezustände werden angemessen behandelt.
+- Fehler- und Ladezustände werden angemessen behandelt.
 - Änderungen wurden selbst überprüft.
 - Notwendige Dokumentation wurde aktualisiert.
-- Der Code wurde erfolgreich in `main` integriert.
-- Das zugehörige Issue wurde geschlossen.
+- Code wurde in `main` integriert.
+- Zugehöriges Issue wurde geschlossen.
 
-Nicht jedes Kriterium ist bei jeder Dokumentations- oder Konfigurationsaufgabe relevant. Die Kriterien werden entsprechend dem Aufgabentyp angewendet.
+Die Kriterien werden passend zum jeweiligen Aufgabentyp angewendet.
 
----
+## 8. Persönlicher Entwicklungsprozess
 
-# 8. Persönlicher Entwicklungsprozess
-
-Body Progress ist gleichzeitig ein praktisches Lernprojekt.
-
-Die eigenständige Entwicklung ist deshalb ein bewusstes Projektziel.
+Body Progress ist gleichzeitig ein praktisches Lernprojekt. Die eigenständige Entwicklung ist deshalb ein bewusstes Projektziel.
 
 Bei technischen Problemen gilt folgende Reihenfolge:
 
@@ -464,4 +227,4 @@ Bei technischen Problemen gilt folgende Reihenfolge:
 
 Unterstützung soll primär dazu dienen, Zusammenhänge zu verstehen und eigene Lösungsansätze zu verbessern.
 
-Die eigenständige Problemlösung ist ein wichtiger Teil des Lernprozesses. Es geht nicht darum, jede Herausforderung möglichst schnell zu umgehen, sondern langfristig selbstständig professionelle Software entwickeln zu können.
+Ziel ist es, langfristig selbstständig professionelle Software entwickeln zu können.
