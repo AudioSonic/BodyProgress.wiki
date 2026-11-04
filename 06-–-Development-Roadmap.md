@@ -1,23 +1,16 @@
 ## 1. Ziel der Roadmap
 
-Diese Roadmap definiert den vollständigen Entwicklungsprozess von Body Progress v1.0.
+Diese Roadmap definiert den Entwicklungsprozess von Body Progress v1.0. Das Projekt wird in aufeinander aufbauende Milestones unterteilt. Jeder Milestone besitzt ein konkretes Ziel, einen definierten Umfang, Lernziele und eine Definition of Done.
 
-Das Projekt wird in aufeinander aufbauende Milestones unterteilt. Jeder Milestone besitzt ein konkretes Entwicklungsziel, einen definierten Funktionsumfang, Lernziele, technische Schwerpunkte, erwartete Ergebnisse und eine Definition of Done.
+**Entwicklungsprinzipien:**
+- Eigenständige Implementierung und Problemlösung.
+- Projektbasiertes Lernen durch praktische Anwendung.
+- Schrittweise Steigerung der technischen Komplexität.
+- Dokumentation wichtiger Erkenntnisse und Entscheidungen.
+- Qualität und Verständlichkeit vor Geschwindigkeit.
+- Ein Milestone gilt erst nach Erfüllung seiner Definition of Done als abgeschlossen.
 
-Die Roadmap dient als zentrale Orientierung während der Entwicklung. Sie soll sicherstellen, dass das Projekt strukturiert umgesetzt wird und jederzeit nachvollziehbar bleibt, welche Ziele bereits erreicht wurden und welche noch ausstehen.
-
-### Entwicklungsprinzipien
-
-- **Eigenständige Entwicklung:** Die Implementierung erfolgt eigenständig. Externe Unterstützung dient primär dem Verständnis, der Recherche und der Fehleranalyse.
-- **Projektbasiertes Lernen:** Neue technische Konzepte werden möglichst direkt im Projekt angewendet.
-- **Schrittweise Komplexität:** Neue Funktionen bauen auf bereits vorhandenen Grundlagen auf.
-- **Nachvollziehbarkeit:** Entscheidungen, technische Erkenntnisse und Probleme werden dokumentiert.
-- **Qualität vor Geschwindigkeit:** Funktionierende und verständliche Lösungen haben Vorrang vor möglichst schneller Umsetzung.
-- **Abgeschlossene Milestones:** Ein Milestone gilt erst dann als abgeschlossen, wenn seine Definition of Done erfüllt ist.
-
----
-
-## 2. Übersicht
+## 2. Milestone Overview
 
 | Milestone | Bezeichnung | Schwerpunkt |
 |---|---|---|
@@ -26,671 +19,351 @@ Die Roadmap dient als zentrale Orientierung während der Entwicklung. Sie soll s
 | M2 | Backend & Database | API, Datenbank und Authentifizierung |
 | M3 | Measurement Management | Messungen und Profilverwaltung |
 | M4 | Dashboard | Zentrale Fortschrittsübersicht |
-| M5 | Progress & Statistics | Statistiken und Verlaufsdiagramme |
+| M5 | Progress & Statistics | Statistiken und Diagramme |
 | M6 | Daily Goals & Year Overview | Tagesziele und Jahresübersicht |
 | M7 | Milestones & Progress Photos | Meilensteine und Fortschrittsfotos |
-| M8 | PWA & User Experience | Installation, Responsiveness und Benutzerfreundlichkeit |
+| M8 | PWA & User Experience | Installation und Benutzerfreundlichkeit |
 | M9 | Testing & Release | Qualitätssicherung und Veröffentlichung |
 
----
+## 3. Milestones
 
-# 3. Milestones
+### M0 – Project Planning
 
-## M0 – Project Planning
+<badge color="warning">In Bearbeitung</badge>
 
-**Status:** Abgeschlossen
+**Ziel:** Eine vollständige und nachvollziehbare Planungsgrundlage für die Entwicklung schaffen.
 
-### Ziel
-Das Projekt vollständig planen und eine verbindliche Grundlage für die Entwicklung schaffen.
+**Umfang:**
+- Projektziele und Anforderungen definieren.
+- UI/UX-Konzept erstellen.
+- Architektur und Technologie-Stack festlegen.
+- Datenmodell und API-Konzept entwerfen.
+- Entwicklungsroadmap erstellen.
+- GitHub Repository und Wiki einrichten.
+- Entwicklungsprozess und Glossar dokumentieren.
 
-### Umfang
-- Projektidee und Zielsetzung definieren
-- Funktionale und nichtfunktionale Anforderungen festlegen
-- UI/UX-Konzept erstellen
-- Architektur und Technologie-Stack festlegen
-- Datenmodell entwerfen
-- API-Konzept definieren
-- Entwicklungsroadmap erstellen
-- GitHub Repository und Wiki einrichten
-- Glossar und Entwicklungsprozess dokumentieren
+**Lernziele:** Anforderungen formulieren, Architekturentscheidungen treffen, Datenmodelle entwerfen und ein Softwareprojekt eigenständig planen.
 
-### Lernziele
-- Anforderungen strukturiert formulieren
-- Technische Entscheidungen nachvollziehbar treffen
-- Ein Datenmodell konzeptionell entwerfen
-- Architekturentscheidungen verstehen
-- Ein Softwareprojekt eigenständig planen und dokumentieren
+**Ergebnisse:** Abgestimmte Projektdokumentation, Entwicklungsroadmap und eingerichtetes Repository.
 
-### Ergebnisse
-- Project Requirements
-- UI/UX Design
-- Architecture
-- Data Model
-- API Reference
-- Development Roadmap
-- GitHub Repository und Wiki
+**Definition of Done:**
+- Anforderungen und UI/UX sind dokumentiert.
+- Architektur, Datenmodell und API sind abgestimmt.
+- Alle Milestones sind definiert.
+- Repository und Wiki sind eingerichtet.
+- Der Entwicklungsprozess ist dokumentiert.
 
-### Definition of Done
-- Alle wesentlichen Anforderungen sind dokumentiert.
-- UI/UX und Architektur sind ausreichend definiert.
-- Datenmodell und API-Konzept sind abgestimmt.
-- Die Entwicklungsroadmap ist vollständig.
-- Das Repository und die Projektdokumentation sind eingerichtet.
+### M1 – Project Foundation
 
----
+**Ziel:** Eine funktionierende Entwicklungsumgebung sowie die grundlegende Frontend- und Backend-Struktur aufbauen.
 
-## M1 – Project Foundation
+**Umfang:**
+- React, TypeScript und Vite einrichten.
+- React Router und grundlegendes Layout integrieren.
+- Navigation und zentrale Styles vorbereiten.
+- ASP.NET Core Web API erstellen.
+- Swagger, Konfiguration, Logging und Dependency Injection einrichten.
+- Frontend und Backend verbinden.
+- Git-Workflow und Entwicklungsdokumentation etablieren.
 
-### Ziel
-Eine funktionierende Entwicklungsumgebung aufbauen und die grundlegende Struktur von Frontend und Backend einrichten.
+**Lernziele:** Projektstrukturen, TypeScript, ASP.NET Core, Dependency Injection, HTTP-Kommunikation und Git verstehen.
 
-### Umfang
+**Ergebnisse:** Startfähiges Frontend und Backend, funktionierende Navigation und API-Verbindung.
 
-**Frontend**
-- React, TypeScript und Vite einrichten
-- Grundlegende Projektstruktur erstellen
-- React Router integrieren
-- Globale Layoutstruktur vorbereiten
-- Navigationskonzept umsetzen
-- Designsystem und zentrale Styles einrichten
+**Definition of Done:**
+- Frontend und Backend starten lokal.
+- Beide Projekte besitzen eine nachvollziehbare Struktur.
+- Die Kommunikation zwischen Frontend und Backend funktioniert.
+- Navigation und Git-Workflow sind eingerichtet.
 
-**Backend**
-- ASP.NET Core Web API erstellen
-- Projektstruktur einrichten
-- Swagger/OpenAPI integrieren
-- Konfiguration und Logging vorbereiten
-- Dependency Injection kennenlernen und einsetzen
-- Frontend und Backend miteinander verbinden
+### M2 – Backend & Database
 
-**Entwicklungsprozess**
-- Git-Workflow etablieren
-- Branches und Commits sinnvoll verwenden
-- README und Entwicklungsdokumentation vorbereiten
+**Ziel:** Eine funktionsfähige Backend-Grundlage mit Datenbank, API und Authentifizierung entwickeln.
 
-### Lernziele
-- React-Projektstruktur verstehen
-- TypeScript im Projekt anwenden
-- ASP.NET-Core-Projektstruktur verstehen
-- Dependency Injection und Konfiguration verstehen
-- HTTP-Kommunikation zwischen Frontend und Backend verstehen
-- Git und GitHub eigenständig nutzen
-- Entwicklungsprobleme systematisch analysieren
+**Umfang:**
+- PostgreSQL und Entity Framework Core einrichten.
+- Entities, DbContext, Beziehungen und Migrationen umsetzen.
+- REST-Endpunkte und DTOs erstellen.
+- Validierung und ProblemDetails integrieren.
+- Asynchrone Datenbankzugriffe verwenden.
+- Cookie Authentication mit Login und Logout implementieren.
+- Geschützte Endpunkte und Benutzerprofilzugriff einrichten.
+- HTTPS, sichere Cookies, CSRF-Schutz und CORS beziehungsweise Same-Origin berücksichtigen.
 
-### Technische Schwerpunkte
-React, TypeScript, Vite, React Router, ASP.NET Core, REST, Dependency Injection, Middleware, Logging, Git.
+**Lernziele:** REST-APIs, SQL, relationale Datenbanken, EF Core, DTOs, Validierung und Authentifizierung verstehen.
 
-### Ergebnisse
-- Startfähiges React-Frontend
-- Startfähiges ASP.NET-Core-Backend
-- Grundlegende Navigation
-- Funktionierende Verbindung zwischen Frontend und Backend
-- Dokumentierter Entwicklungsworkflow
+**Ergebnisse:** Funktionierende Datenbank, umgesetztes Datenmodell, API-Grundstruktur und geschützte Endpunkte.
 
-### Definition of Done
-- Frontend und Backend lassen sich lokal starten.
-- Beide Anwendungen besitzen eine nachvollziehbare Grundstruktur.
-- Das Frontend kann erfolgreich mit dem Backend kommunizieren.
-- Die Navigation funktioniert.
-- Das Projekt ist unter Git versioniert.
-- Die Entwicklungsumgebung ist dokumentiert.
-
----
-
-## M2 – Backend & Database
-
-### Ziel
-Eine funktionsfähige Backend-Grundlage mit Datenbank, API-Struktur und Authentifizierung entwickeln.
-
-### Umfang
-
-**Datenbank**
-- PostgreSQL einrichten
-- Entity Framework Core integrieren
-- Datenmodell als Entities umsetzen
-- DbContext konfigurieren
-- Datenbankmigrationen erstellen
-- Beziehungen und Constraints definieren
-
-**API**
-- REST-Endpunkte strukturieren
-- DTOs einsetzen
-- CRUD-Grundlagen implementieren
-- Eingabevalidierung einrichten
-- Fehlerbehandlung und ProblemDetails integrieren
-- Asynchrone Datenbankzugriffe verwenden
-
-**Authentifizierung**
-- Cookie Authentication einrichten
-- Login und Logout implementieren
-- Geschützte API-Endpunkte einrichten
-- Benutzerprofil abrufen können
-
-**Sicherheit**
-- Zugangsdaten und Secrets schützen
-- HTTPS konfigurieren
-- Cookie-Einstellungen berücksichtigen
-- CSRF-Schutz und CORS beziehungsweise Same-Origin-Konzept berücksichtigen
-
-### Lernziele
-- REST-APIs eigenständig entwickeln
-- HTTP-Methoden und Statuscodes verstehen
-- Entity Framework Core anwenden
-- SQL-Grundlagen und relationale Datenbanken verstehen
-- DTOs und Validierung einsetzen
-- Authentifizierung und Autorisierung verstehen
-- Sicherheitsgrundlagen für Webanwendungen kennenlernen
-
-### Technische Schwerpunkte
-ASP.NET Core Web API, PostgreSQL, EF Core, LINQ, SQL, DTOs, Cookie Authentication, ProblemDetails, HTTP.
-
-### Ergebnisse
-- Funktionierende Datenbank
-- Umgesetztes Datenmodell
-- API-Grundstruktur
-- Login- und Logout-Funktion
-- Geschützte API-Endpunkte
-- Swagger-Dokumentation
-
-### Definition of Done
-- Die Anwendung kann eine Verbindung zur Datenbank herstellen.
-- Alle vorgesehenen Entities und Beziehungen sind umgesetzt.
-- Migrationen funktionieren.
-- Die Authentifizierung funktioniert.
-- Geschützte Endpunkte sind nur nach erfolgreicher Anmeldung erreichbar.
-- API-Eingaben werden serverseitig validiert.
+**Definition of Done:**
+- Datenbankverbindung und Migrationen funktionieren.
+- Entities und Beziehungen sind umgesetzt.
+- Login und Logout funktionieren.
+- Geschützte Endpunkte sind abgesichert.
+- Eingaben werden serverseitig validiert.
 - Fehler werden nachvollziehbar zurückgegeben.
 
----
+### M3 – Measurement Management
 
-## M3 – Measurement Management
+**Ziel:** Körpermessungen und persönliche Grundeinstellungen vollständig verwalten können.
 
-### Ziel
-Die zentrale Funktion von Body Progress entwickeln: Körpermessungen erfassen, verwalten und dauerhaft speichern.
+**Umfang:**
+- Profilverwaltung und Körpergröße.
+- Messungen erstellen, anzeigen, bearbeiten und löschen.
+- Messungen chronologisch auflisten und nach Zeitraum filtern.
+- Gewicht, KFA und optionale Körperumfänge erfassen.
+- BMI automatisch berechnen.
+- Eingaben und Wertebereiche validieren.
 
-### Umfang
+**Lernziele:** CRUD-Funktionen, React-Formulare, API-Kommunikation, Validierung und Komponentenstruktur.
 
-**Profilverwaltung**
-- Körpergröße hinterlegen
-- Profilinformationen abrufen und bearbeiten
+**Ergebnisse:** Profilverwaltung, Messungsübersicht und vollständige Messungsverwaltung.
 
-**Messungsverwaltung**
-- Neue Messung erstellen
-- Bestehende Messung bearbeiten
-- Messung löschen
-- Messungen chronologisch auflisten
-- Messungen nach Zeitraum filtern
-
-**Messdaten**
-- Datum
-- Gewicht
-- Körperfettanteil
-- Bauchumfang
-- Brustumfang
-- Bizepsumfang
-- Hüftumfang
-- Oberschenkelumfang
-
-**Berechnungen**
-- BMI automatisch berechnen
-- Berechnung auf Basis der Körpergröße und des Gewichts
-
-**Validierung**
-- Pflichtfelder prüfen
-- Wertebereiche validieren
-- Datumsangaben überprüfen
-- Doppelte beziehungsweise unzulässige Einträge berücksichtigen
-
-### Lernziele
-- CRUD-Funktionen vollständig umsetzen
-- Frontend-Formulare entwickeln
-- Daten zwischen Frontend und Backend übertragen
-- API-Fehler behandeln
-- Daten validieren
-- Komponenten sinnvoll strukturieren
-- Wiederverwendbare UI-Elemente entwickeln
-
-### Technische Schwerpunkte
-React Forms, TypeScript, REST-API, EF Core, DTOs, Validierung, State Management, HTTP-Kommunikation.
-
-### Ergebnisse
-- Profilverwaltung
-- Messungsübersicht
-- Formular für neue Messungen
-- Bearbeiten und Löschen von Messungen
-- Automatische BMI-Berechnung
-
-### Definition of Done
-- Messungen können vollständig erstellt, angezeigt, bearbeitet und gelöscht werden.
-- Alle Daten werden dauerhaft in der Datenbank gespeichert.
-- Die Messungsliste wird chronologisch dargestellt.
+**Definition of Done:**
+- Messungen können vollständig verwaltet werden.
+- Daten werden dauerhaft gespeichert.
+- Messungen werden chronologisch angezeigt.
 - BMI wird korrekt berechnet.
-- Pflichtfelder und Wertebereiche werden validiert.
-- Fehler und erfolgreiche Aktionen werden verständlich kommuniziert.
+- Validierung und Fehlermeldungen funktionieren.
 
----
+### M4 – Dashboard
 
-## M4 – Dashboard
+**Ziel:** Eine zentrale Übersicht über den aktuellen Stand der Challenge entwickeln.
 
-### Ziel
-Eine zentrale Übersicht entwickeln, die den aktuellen Stand der Challenge auf einen Blick darstellt.
+**Umfang:**
+- Aktuelle Messung und Körperwerte anzeigen.
+- KFA-Fortschritt als Progress Ring darstellen.
+- Gewichtsfortschritt als Progress Bar darstellen.
+- BMI anzeigen.
+- Tagesziele und nächsten Milestone anzeigen.
+- Letzte Messung darstellen.
+- Verknüpfung zur neuen Messung bereitstellen.
+- Aggregierten Dashboard-Endpunkt implementieren.
 
-### Umfang
-- Aktuellsten Messdatensatz abrufen
-- Aktuellen KFA anzeigen
-- KFA-Fortschritt als Progress Ring darstellen
-- Gewichtsfortschritt als sekundäre Progress Bar darstellen
-- BMI anzeigen
-- Weitere Körperwerte anzeigen
-- Tagesziele anzeigen
-- Nächsten Meilenstein anzeigen
-- Letzte Messung anzeigen
-- Verknüpfung zur neuen Messung bereitstellen
+**Lernziele:** API-Aggregation, Datenberechnung, dynamische UI-Komponenten sowie Lade-, Leer- und Fehlerzustände.
 
-**Backend**
-- Dashboard-Aggregat-Endpunkt implementieren
-- Relevante Daten für das Dashboard zusammenführen
+**Ergebnisse:** Vollständig funktionsfähiges Dashboard mit Fortschrittsanzeigen.
 
-### Lernziele
-- Mehrere Datenquellen sinnvoll zusammenführen
-- Aggregierte API-Endpunkte entwickeln
-- Berechnete Werte darstellen
-- Datenabhängige UI-Komponenten entwickeln
-- Lade-, Leer- und Fehlerzustände berücksichtigen
-
-### Technische Schwerpunkte
-React Components, Hooks, API-Aggregation, Datenberechnung, Conditional Rendering, CSS.
-
-### Ergebnisse
-- Vollständig funktionsfähiges Dashboard
-- KFA-Progress Ring
-- Gewichts-Progress Bar
-- Übersicht der Körperwerte
-- Anzeige der Tagesziele und des nächsten Meilensteins
-
-### Definition of Done
-- Das Dashboard zeigt die aktuellsten verfügbaren Daten.
-- Der KFA-Fortschritt wird korrekt zwischen Ausgangswert und Zielwert berechnet.
-- Der Gewichtsfortschritt wird korrekt dargestellt.
+**Definition of Done:**
+- Aktuelle Daten werden korrekt angezeigt.
+- KFA- und Gewichtsfortschritt werden korrekt berechnet.
 - Fehlende Messungen werden sinnvoll behandelt.
-- Alle Dashboard-Informationen werden über die vorgesehene API geladen.
+- Dashboard-Daten werden über den vorgesehenen API-Endpunkt geladen.
 
----
+### M5 – Progress & Statistics
 
-## M5 – Progress & Statistics
+**Ziel:** Die körperliche Entwicklung über verschiedene Zeiträume visualisieren.
 
-### Ziel
-Eine Verlaufsübersicht entwickeln, mit der sich die körperliche Entwicklung über verschiedene Zeiträume analysieren lässt.
+**Umfang:**
+- Diagramme für Gewicht, KFA, BMI und alle fünf Körperumfänge.
+- Auswahl verschiedener Zeiträume: 1 Monat, 3 Monate, 6 Monate, 1 Jahr und gesamter Zeitraum.
+- Interaktive Messpunkte mit Datum und Wert.
+- Zugehörige Messungsliste anzeigen.
 
-### Umfang
-- Verlauf für Gewicht anzeigen
-- Verlauf für KFA anzeigen
-- Verlauf für BMI anzeigen
-- Verlauf für Bauch-, Brust-, Bizeps-, Hüft- und Oberschenkelumfang anzeigen
-- Zeitraum auswählen:
-  - 1 Monat
-  - 3 Monate
-  - 6 Monate
-  - 1 Jahr
-  - Gesamter Zeitraum
-- Liniendiagramme darstellen
-- Einzelne Messpunkte auswählen
-- Tooltip mit Messwert und Datum anzeigen
-- Zugehörige Messungsliste darstellen
+**Lernziele:** Datenvisualisierung, Recharts, Datenfilterung, Sortierung und interaktive Komponenten.
 
-### Lernziele
-- Daten für Visualisierungen aufbereiten
-- Diagrammbibliotheken integrieren
-- Dynamische Diagramme entwickeln
-- Daten filtern und sortieren
-- Interaktive UI-Komponenten umsetzen
-- Mit unterschiedlichen Datenmengen umgehen
+**Ergebnisse:** Verlaufsseite mit Diagrammen, Zeitraumfiltern und Messungsliste.
 
-### Technische Schwerpunkte
-Recharts, Datenfilterung, Array-Methoden, React State, TypeScript, API-Abfragen.
-
-### Ergebnisse
-- Verlaufsseite
-- Interaktive Diagramme
-- Zeitraumfilter
-- Messungsliste
-
-### Definition of Done
-- Alle vorgesehenen Messwerte können ausgewählt werden.
-- Diagramme zeigen die korrekten Messdaten.
+**Definition of Done:**
+- Alle vorgesehenen Messwerte sind auswählbar.
+- Diagramme zeigen korrekte Daten.
 - Zeiträume können gewechselt werden.
 - Messpunkte zeigen Datum und Wert.
 - Fehlende Daten werden sinnvoll dargestellt.
 
----
+### M6 – Daily Goals & Year Overview
 
-## M6 – Daily Goals & Year Overview
+**Ziel:** Tägliche Aktivitäten dokumentieren und den Fortschritt über die gesamte Challenge visualisieren.
 
-### Ziel
-Die täglichen Aktivitäten dokumentieren und den Fortschritt über die gesamte 365-Tage-Challenge visualisieren.
+**Umfang:**
+- Kraftsport, Ernährung und Cardio erfassen.
+- Tagesziele nachträglich bearbeiten.
+- Maximal einen Datensatz pro Datum speichern.
+- Nur bei mindestens einem dokumentierten Ziel einen Datensatz erstellen.
+- 365-Tage-Übersicht mit Monatsgruppierung umsetzen.
+- Tagesstatus farblich darstellen.
+- Vergangene Tage auswählen und Tagesdetails anzeigen.
 
-### Umfang
+**Statusregeln:**
+- Grün: Alle drei Ziele erreicht.
+- Gelb: Ein oder zwei Ziele erreicht.
+- Rot: Kein Ziel erreicht, sofern ein Datensatz existiert.
+- Neutral: Vergangener Tag ohne Eintrag.
+- Grau: Zukunft.
 
-**Tagesziele**
-- Krafttraining dokumentieren
-- Ernährung dokumentieren
-- Cardio dokumentieren
-- Tagesziele nachträglich bearbeiten
-- Tagesziele dauerhaft speichern
-- Pro Datum maximal einen Tagesdatensatz führen
-- Nur dann einen Datensatz anlegen, wenn mindestens ein Ziel dokumentiert wird
+**Lernziele:** Datumsverarbeitung, Kalenderlogik, Datenaggregation, CSS Grid und API-Upsert.
 
-**Jahresübersicht**
-- 365-Tage-Übersicht erstellen
-- Tage nach Monaten gruppieren
-- Tagesstatus farblich darstellen:
-  - Grün: Alle drei Ziele erreicht
-  - Gelb: Ein oder zwei Ziele erreicht
-  - Rot: Kein Ziel erreicht, sofern ein Tagesdatensatz existiert
-  - Neutral: Vergangener Tag ohne Eintrag
-  - Grau: Zukunft
-- Vergangenen Tag auswählen
-- Zugehörige Tagesziele anzeigen
+**Ergebnisse:** Tageszielverwaltung und interaktive Jahresübersicht.
 
-### Lernziele
-- Datumsbasierte Datenmodelle umsetzen
-- Kalenderlogik verstehen
-- Daten nach Datum gruppieren
-- Komplexere UI-Visualisierungen entwickeln
-- Daten nachträglich bearbeiten
-- Zustände aus mehreren Einzelwerten ableiten
-
-### Technische Schwerpunkte
-DateOnly, Datumsverarbeitung, React State, Datenaggregation, CSS Grid, API-Upsert.
-
-### Ergebnisse
-- Tageszielverwaltung
-- Jahresübersicht
-- Interaktive Tagesdetails
-- Farbliche Statusdarstellung
-
-### Definition of Done
-- Alle drei Tagesziele können dokumentiert und bearbeitet werden.
-- Tagesdaten werden dauerhaft gespeichert.
-- Für jedes Datum existiert höchstens ein Datensatz.
-- Die Jahresübersicht umfasst den vollständigen Challenge-Zeitraum.
-- Die Statusfarben entsprechen den festgelegten Regeln.
+**Definition of Done:**
+- Tagesziele können erfasst und bearbeitet werden.
+- Pro Datum existiert höchstens ein Datensatz.
+- Die Jahresübersicht umfasst den gesamten Challenge-Zeitraum.
+- Statusfarben entsprechen den festgelegten Regeln.
 - Vergangene Tage ohne Eintrag bleiben neutral.
 
----
+### M7 – Milestones & Progress Photos
 
-## M7 – Milestones & Progress Photos
+**Ziel:** Zwischenziele und visuelle Fortschrittsdokumentation integrieren.
 
-### Ziel
-Die langfristige Motivation durch messbare Zwischenziele und visuelle Fortschrittsdokumentation unterstützen.
-
-### Umfang
+**Umfang:**
 
 **Milestones**
-- Vordefinierte Gewichtsmeilensteine hinterlegen
-- Fortschritt zu jedem Meilenstein anzeigen
-- Meilenstein automatisch erkennen
-- Erreichen eines Meilensteins anhand von drei beliebigen qualifizierenden Messungen bestätigen
-- Erreichte Meilensteine dauerhaft speichern
-- Vertikale Timeline darstellen
+- Vordefinierte Gewichtsetappen anzeigen.
+- Fortschritt und Status visualisieren.
+- Erkennung anhand von drei beliebigen qualifizierenden Messungen.
+- Erreichte Milestones dauerhaft speichern.
+- Vertikale Timeline umsetzen.
 
 **Progress Photos**
-- Fotos einer Messung zuordnen
-- Vier optionale Perspektiven unterstützen:
-  - Gesicht frontal
-  - Gesicht seitlich
-  - Körper frontal
-  - Körper seitlich
-- Fotos nach Messdatum gruppieren
-- Gewicht und KFA zum jeweiligen Fotodatum anzeigen
-- Fotos privat speichern
-- Fotos anzeigen und löschen
+- Vier optionale Fotoperspektiven unterstützen.
+- Fotos einer Messung zuordnen.
+- Nach Messdatum gruppieren.
+- Gewicht und KFA zum Fotodatum anzeigen.
+- Fotos privat speichern, anzeigen und löschen.
 
 **Photo Alignment Guide**
-- Kamera-Overlay integrieren
-- SVG-Silhouetten für die vier Perspektiven bereitstellen
-- Overlay standardmäßig aktivieren
-- Transparenz einstellbar machen
-- Overlay deaktivierbar machen
-- Overlay nicht in das gespeicherte Foto einbrennen
+- SVG-Silhouetten für alle vier Perspektiven.
+- Kamera-Overlay standardmäßig aktivieren.
+- Transparenz anpassen und Overlay deaktivieren können.
+- Overlay nicht in das gespeicherte Foto einbrennen.
 
 **Backend**
-- Foto-Upload über die ASP.NET-Core-API
-- Serverseitige Validierung
-- Speicherung in Cloud Object Storage
-- Private Zugriffsrechte sicherstellen
+- Foto-Upload über die API.
+- Serverseitige Validierung.
+- Speicherung im Cloud Object Storage.
+- Geschützte Zugriffsrechte.
 
-### Lernziele
-- Datei-Uploads umsetzen
-- Multipart-Requests verstehen
-- Dateien sicher speichern und abrufen
-- Cloud Object Storage integrieren
-- Beziehungen zwischen Datenbankeinträgen und Dateien verwalten
-- SVG und Kamera-Overlays einsetzen
-- Geschäftslogik für automatische Statusänderungen entwickeln
+**Lernziele:** Datei-Uploads, Multipart-Requests, Cloud Storage, SVG, Camera API und Geschäftslogik.
 
-### Technische Schwerpunkte
-File Uploads, Multipart/Form-Data, Cloud Storage, SVG, Camera API, Geschäftslogik, Datenbankbeziehungen.
+**Ergebnisse:** Milestone-Timeline, Foto-Galerie, Upload-Funktion und Alignment Guide.
 
-### Ergebnisse
-- Milestone-Verwaltung
-- Timeline
-- Fortschrittsfoto-Galerie
-- Foto-Upload und -Löschung
-- Photo Alignment Guide
-
-### Definition of Done
-- Meilensteine werden anhand der festgelegten Regeln erkannt.
-- Drei beliebige qualifizierende Messungen reichen zur Bestätigung.
-- Erreichte Meilensteine bleiben dauerhaft abgeschlossen.
+**Definition of Done:**
+- Milestones werden korrekt erkannt und dauerhaft gespeichert.
 - Alle vier Fotoperspektiven können optional gespeichert werden.
 - Fotos sind der richtigen Messung zugeordnet.
-- Fotos sind ausschließlich nach erfolgreicher Authentifizierung zugänglich.
-- Das Kamera-Overlay funktioniert für alle vier Perspektiven.
+- Fotos sind nur authentifiziert zugänglich.
+- Der Alignment Guide funktioniert für alle Perspektiven.
 
----
+### M8 – PWA & User Experience
 
-## M8 – PWA & User Experience
+**Ziel:** Body Progress als installierbare, responsive Webanwendung bereitstellen.
 
-### Ziel
-Body Progress als installierbare, responsive Webanwendung bereitstellen und die allgemeine Benutzerfreundlichkeit vervollständigen.
+**Umfang:**
+- Web App Manifest und Service Worker einrichten.
+- Installierbarkeit und App-Icons konfigurieren.
+- Statische Ressourcen cachen.
+- Smartphone-, Tablet- und Desktop-Layouts optimieren.
+- Mobile Bottom Navigation und Desktop Sidebar umsetzen.
+- Lade-, Fehler- und Erfolgszustände vereinheitlichen.
+- Formulare, Touch-Bedienung und Accessibility verbessern.
+- Verständliche Offline-Hinweise integrieren.
 
-### Umfang
+**Lernziele:** PWA, Service Worker, Caching, Responsive Design und Accessibility.
 
-**Progressive Web App**
-- Web App Manifest erstellen
-- Service Worker einrichten
-- Installierbarkeit ermöglichen
-- App-Icons und Startbildschirm konfigurieren
-- Statische Ressourcen cachen
-- Offline-Grundfunktionen bereitstellen
+**Ergebnisse:** Installierbare PWA mit responsiver Oberfläche und grundlegender Offline-Unterstützung.
 
-**Responsive Design**
-- Smartphone optimieren
-- Tablet optimieren
-- Desktop-Layout umsetzen
-- Mobile Bottom Navigation
-- Desktop Sidebar
-
-**Benutzerfreundlichkeit**
-- Einheitliche Ladezustände
-- Einheitliche Fehleranzeigen
-- Erfolgs- und Bestätigungsmeldungen
-- Formulare und Eingaben optimieren
-- Touch-Bedienung verbessern
-- Accessibility-Grundlagen berücksichtigen
-
-**Offline-Verhalten**
-- App-Grundstruktur und statische Ressourcen offline verfügbar machen
-- Messungen und Tagesziele nur bei bestehender Internetverbindung bearbeiten
-- Verständliche Offline-Hinweise anzeigen
-
-### Lernziele
-- PWA-Grundlagen verstehen
-- Service Worker und Caching verstehen
-- Responsive Layouts entwickeln
-- Mobile-first Design anwenden
-- Accessibility-Grundlagen berücksichtigen
-- Lade- und Fehlerzustände konsistent gestalten
-
-### Technische Schwerpunkte
-PWA, Web App Manifest, Service Worker, Cache API, CSS Media Queries, Responsive Design, Accessibility.
-
-### Ergebnisse
-- Installierbare PWA
-- Responsive Benutzeroberfläche
-- Offline-Grundfunktionen
-- Einheitliches UX-Verhalten
-
-### Definition of Done
-- Die Anwendung kann auf unterstützten Geräten installiert werden.
-- Die statischen Ressourcen werden wie vorgesehen gecacht.
-- Die Anwendung zeigt bei fehlender Verbindung einen verständlichen Zustand.
-- Messungen und Tagesziele können nicht fälschlich als offline gespeichert erscheinen.
+**Definition of Done:**
+- Anwendung kann auf unterstützten Geräten installiert werden.
+- Statische Ressourcen werden korrekt gecacht.
+- Offline-Zustände werden verständlich dargestellt.
+- Änderungen an Messungen und Tageszielen benötigen eine Internetverbindung.
 - Alle Ansichten sind auf Smartphone, Tablet und Desktop bedienbar.
-- Die Navigation passt sich dem jeweiligen Gerät an.
 
----
+### M9 – Testing & Release
 
-## M9 – Testing & Release
+**Ziel:** Die Anwendung umfassend prüfen, absichern und als Version 1.0 veröffentlichen.
 
-### Ziel
-Die Anwendung umfassend prüfen, absichern und als Version 1.0 produktiv veröffentlichen.
-
-### Umfang
+**Umfang:**
 
 **Testing**
-- Unit Tests für wichtige Geschäftslogik
-- Integrationstests für Backend und API
-- Frontend-Komponententests
-- Tests für zentrale Benutzerabläufe
-- Validierungs- und Fehlerfälle prüfen
-- Responsive Verhalten prüfen
-- Authentifizierung und Zugriffsschutz testen
+- Unit Tests für wichtige Geschäftslogik.
+- Backend-Integrationstests.
+- Frontend-Komponententests.
+- Tests zentraler Benutzerabläufe.
+- Validierungs-, Fehler- und Responsive-Tests.
+- Authentifizierungs- und Zugriffsschutztests.
 
 **Sicherheit**
-- Zugriffsrechte überprüfen
-- Cookie- und CSRF-Schutz überprüfen
-- API-Validierung prüfen
-- Geheimnisse und Zugangsdaten absichern
-- Fotozugriffe überprüfen
-- Produktionskonfiguration kontrollieren
+- Zugriffsrechte, Cookies und CSRF-Schutz prüfen.
+- API-Validierung und Fotozugriffe überprüfen.
+- Secrets und Produktionskonfiguration absichern.
 
 **Deployment**
-- Hosting für Frontend und Backend einrichten
-- PostgreSQL produktiv bereitstellen
-- Cloud Object Storage konfigurieren
-- HTTPS aktivieren
-- Produktionsumgebung konfigurieren
-- Datenbank-Backups einrichten
+- Frontend und Backend hosten.
+- PostgreSQL und Cloud Object Storage produktiv einrichten.
+- HTTPS aktivieren.
+- Backups und Wiederherstellung einrichten und prüfen.
 
 **Dokumentation**
-- README vervollständigen
-- Installations- und Deployment-Anleitung erstellen
-- Architektur und technische Entscheidungen aktualisieren
-- Bekannte Einschränkungen dokumentieren
-- Release Notes erstellen
+- README und Deployment-Anleitung vervollständigen.
+- Architektur und technische Entscheidungen aktualisieren.
+- Bekannte Einschränkungen dokumentieren.
+- Release Notes erstellen.
 
-### Lernziele
-- Unit- und Integrationstests schreiben
-- Testfälle eigenständig definieren
-- Fehler systematisch reproduzieren und beheben
-- CI/CD-Grundlagen verstehen
-- Anwendungen produktiv deployen
-- Sicherheitsaspekte überprüfen
-- Backups und Wiederherstellung verstehen
-- Software-Releases planen
+**Lernziele:** Testing, Fehleranalyse, CI/CD, Deployment, Sicherheit und Backups.
 
-### Technische Schwerpunkte
-xUnit, Integration Testing, Frontend Testing, GitHub Actions, CI/CD, Deployment, HTTPS, Logging, Backups.
+**Ergebnisse:** Getestete Anwendung, produktive Hosting-Umgebung, Backups und vollständige Dokumentation.
 
-### Ergebnisse
-- Getestete Anwendung
-- Produktive Hosting-Umgebung
-- Eingerichtete Backups
-- Vollständige technische Dokumentation
-- Body Progress v1.0 Release
-
-### Definition of Done
-- Alle zentralen Funktionen sind getestet.
+**Definition of Done:**
+- Zentrale Funktionen sind getestet.
 - Kritische Fehler sind behoben.
 - Authentifizierung und Datenzugriffe sind abgesichert.
-- Die Anwendung läuft produktiv über HTTPS.
+- Anwendung läuft produktiv über HTTPS.
 - Datenbank und Fotos werden zuverlässig gespeichert.
-- Backups sind eingerichtet und die Wiederherstellung wurde geprüft.
-- Die Anwendung ist auf den vorgesehenen Geräten nutzbar.
-- Die Dokumentation ist vollständig.
-- Version 1.0 ist veröffentlicht.
-
----
+- Backups und Wiederherstellung sind geprüft.
+- Dokumentation ist vollständig.
+- Body Progress v1.0 ist veröffentlicht.
 
 ## 4. Projektabschluss – Version 1.0
 
-Body Progress v1.0 gilt als abgeschlossen, wenn sämtliche Milestones M0 bis M9 abgeschlossen sind und die Anwendung produktiv genutzt werden kann.
+Body Progress v1.0 gilt als abgeschlossen, wenn alle Milestones M0 bis M9 abgeschlossen sind und die Anwendung produktiv genutzt werden kann.
 
-### Release-Funktionsumfang
+**Release-Funktionsumfang:**
+- Persönlicher Login und Profilverwaltung.
+- Körpermessungen inklusive BMI-Berechnung.
+- Dashboard mit KFA- und Gewichtsfortschritt.
+- Verlaufsdiagramme und Statistiken.
+- Tägliche Ziele und 365-Tage-Jahresübersicht.
+- Automatische Gewichtsmilestones.
+- Private Fortschrittsfotos und Photo Alignment Guide.
+- Installierbare, responsive PWA.
+- Basis-Offline-Unterstützung.
+- Zentrale und geräteübergreifende Datenspeicherung.
+- Backups, Sicherheitsmaßnahmen und technische Dokumentation.
 
-- Persönlicher Login
-- Profilverwaltung
-- Körpermessungen erstellen, bearbeiten und löschen
-- Automatische BMI-Berechnung
-- Dashboard mit KFA- und Gewichtsfortschritt
-- Verlaufsdiagramme und Statistiken
-- Tägliche Ziele
-- 365-Tage-Jahresübersicht
-- Automatische Gewichtsmeilensteine
-- Private Fortschrittsfotos
-- Photo Alignment Guide
-- Installierbare PWA
-- Responsives Design
-- Basis-Offline-Unterstützung
-- Zentrale Datenspeicherung
-- Zugriff von verschiedenen Geräten
-- Backups und grundlegende Sicherheitsmaßnahmen
-- Technische Dokumentation und Tests
-
-### Nicht Bestandteil von v1.0
-
-- Mehrbenutzerverwaltung
-- Öffentliche Registrierung
-- Soziale Funktionen
-- KI-gestützte Körperanalyse
-- Automatischer Fotovergleich
-- Offline-Dateneingabe mit Synchronisierung
-- Integration externer Fitness-Tracker
-- Native Android- oder iOS-App
-
----
+**Nicht Bestandteil von v1.0:**
+- Mehrbenutzerverwaltung und öffentliche Registrierung.
+- Soziale Funktionen.
+- KI-gestützte Körperanalyse.
+- Automatischer Fotovergleich.
+- Offline-Dateneingabe mit Synchronisierung.
+- Externe Fitness-Tracker.
+- Native Android- oder iOS-App.
 
 ## 5. Entwicklungs- und Dokumentationsprozess
 
-Für jeden Milestone werden vor Beginn konkrete GitHub Issues erstellt.
+Vor Beginn eines Milestones werden dessen Umfang und Voraussetzungen geprüft. Anschließend werden konkrete GitHub Issues erstellt.
 
-Jeder Milestone und seine Issues sollen folgende Informationen enthalten:
+Jeder Milestone und seine Issues berücksichtigen:
+- Objective und Scope
+- Learning Goals
+- Prerequisites
+- Technical Concepts
+- Deliverables
+- Definition of Done
 
-- **Objective:** Was soll erreicht werden?
-- **Scope:** Welche Funktionen gehören dazu?
-- **Learning Goals:** Was soll dabei gelernt werden?
-- **Prerequisites:** Welche Voraussetzungen müssen erfüllt sein?
-- **Technical Concepts:** Welche Technologien und Konzepte sind relevant?
-- **Deliverables:** Welche Ergebnisse müssen vorliegen?
-- **Definition of Done:** Wann gilt die Arbeit als abgeschlossen?
-
-Während der Entwicklung werden wichtige Erkenntnisse und technische Entscheidungen im Wiki dokumentiert.
-
-### Empfohlener Arbeitsablauf
+**Empfohlener Arbeitsablauf:**
 
 1. Milestone und Umfang prüfen.
-2. Benötigte Kenntnisse und technische Konzepte recherchieren.
+2. Benötigte Kenntnisse und Konzepte recherchieren.
 3. Milestone in überschaubare Issues aufteilen.
 4. Eigenständig eine Lösung planen.
 5. Implementierung durchführen.
 6. Tests und manuelle Prüfungen durchführen.
-7. Ergebnisse dokumentieren.
+7. Erkenntnisse und Entscheidungen dokumentieren.
 8. Definition of Done überprüfen.
 9. Milestone abschließen.
 
 ### Grundsatz
 
-Die Roadmap definiert das Ziel und den Rahmen der Entwicklung. Sie schreibt nicht jeden einzelnen Implementierungsschritt vor.
-
-Die konkrete technische Umsetzung soll während der Entwicklung eigenständig erarbeitet und bei Bedarf dokumentiert werden. Technische Entscheidungen dürfen angepasst werden, wenn sich im Entwicklungsprozess bessere Lösungen ergeben. Wesentliche Änderungen müssen nachvollziehbar festgehalten werden.
+Die Roadmap definiert Ziele und Rahmenbedingungen, nicht jeden einzelnen Implementierungsschritt. Die technische Umsetzung soll eigenständig erarbeitet werden. Entscheidungen dürfen angepasst werden, wenn sich während der Entwicklung bessere Lösungen ergeben. Wesentliche Änderungen werden nachvollziehbar dokumentiert.
