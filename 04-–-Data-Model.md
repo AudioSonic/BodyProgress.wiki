@@ -1,5 +1,3 @@
-# 04 – Data Model
-
 ## 1. Overview
 
 Body Progress verwendet PostgreSQL als relationale Datenbank. Entity Framework Core übernimmt die Abbildung zwischen C#-Objekten und Datenbanktabellen.
