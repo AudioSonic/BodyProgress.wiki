@@ -1,5 +1,3 @@
-# 08 – Development Process
-
 ## 1. Ziel und Grundprinzipien
 
 Diese Seite definiert die verbindlichen Arbeitsweisen und Qualitätsstandards für die Entwicklung von Body Progress.
